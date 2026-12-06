@@ -1,0 +1,79 @@
+{
+  "_leia": "Grafias candidatas da API do PLAXIS SoilTest. O script tenta cada uma na ordem e registra no log qual funcionou. Se o diagnóstico mostrar outro nome, basta colocá-lo no início da lista.",
+
+  "soil_model": {
+    "MC":      ["Mohr-Coulomb", 2],
+    "HS":      ["Hardening soil", "Hardening Soil", 3],
+    "HSsmall": ["HS small", "Hardening soil small", "HSsmall", 4],
+    "SSC":     ["Soft soil creep", "Soft Soil Creep", 6],
+    "MCC":     ["Modified Cam-Clay", "Modified Cam Clay", "Modified CamClay", 8]
+  },
+
+  "material": {
+    "SoilModel":   ["SoilModel"],
+    "Identification": ["Identification", "MaterialName", "Name"],
+    "DrainageType": ["DrainageType"],
+    "gammaUnsat":  ["gammaUnsat", "gamma_unsat"],
+    "gammaSat":    ["gammaSat", "gamma_sat"],
+    "E":           ["Eref", "ERef", "E"],
+    "nu":          ["nu", "Nu", "nuUR"],
+    "c":           ["cref", "cRef", "c"],
+    "phi":         ["phi", "phiRef"],
+    "psi":         ["psi"],
+    "E50":         ["E50ref", "E50Ref"],
+    "Eoed":        ["EoedRef", "Eoedref"],
+    "Eur":         ["EurRef", "Eurref"],
+    "m":           ["powerm", "m", "Powerm"],
+    "pref":        ["pRef", "Pref", "pref"],
+    "Rf":          ["Rf", "RF"],
+    "K0nc":        ["K0nc", "K0NC", "K0Nc"],
+    "nu_ur":       ["nu", "nuUR", "nu_ur", "Nu"],
+    "G0":          ["G0ref", "G0Ref"],
+    "gamma07":     ["gamma07", "gamma0_7", "Gamma07"],
+    "lambda_star": ["lambdaModified", "LambdaModified", "lambdaStar", "lambda*"],
+    "kappa_star":  ["kappaModified", "KappaModified", "kappaStar", "kappa*"],
+    "mu_star":     ["muModified", "MuModified", "muStar", "mu*"],
+    "lambda":      ["lambda", "Lambda", "lambdaMCC"],
+    "kappa":       ["kappa", "Kappa", "kappaMCC"],
+    "M":           ["M", "MCSL", "MCC_M", "Mcc"],
+    "einit":       ["eInit", "einit", "e_init", "EInit"],
+    "UndrainedBehaviour": ["UndrainedBehaviour", "UndrainedBehavior", "UndrainedBehaviourType"],
+    "SkemptonB":   ["SkemptonB", "Skempton_B", "B"]
+  },
+
+  "valores": {
+    "drenagem_nao_drenada": ["Undrained (A)", "Undrained A", "UndrainedA", 1],
+    "comportamento_manual": ["Manual", "Direct", "User-defined", 1]
+  },
+
+  "triaxial": {
+    "objeto":       ["Triaxial"],
+    "nao_drenado":  [["Drainage", "Undrained"], ["DrainageType", "Undrained"], ["IsUndrained", true],
+                     ["TestType", "Undrained"], ["Undrained", true], ["IsDrained", false]],
+    "iso":          [["ConsolidationType", "Isotropic"], ["IsIsotropic", true], ["Consolidation", "Isotropic"],
+                     ["IsotropicConsolidation", true], ["IsK0Consolidated", false]],
+    "k0":           [["ConsolidationType", "K0"], ["IsIsotropic", false], ["Consolidation", "K0"],
+                     ["IsotropicConsolidation", false], ["IsK0Consolidated", true]],
+    "valor_k0":     ["K0", "K0Value", "K0x"],
+    "sigma3":       ["CellPressure", "InitialCellPressure", "Sigma3", "InitialStress"],
+    "precons":      ["VerticalPreconsolidationStress", "VerticalPrecons", "VerticalPreconsStress",
+                     "PreconsolidationStress", "SigmaPVertical", "SigVPrecons"],
+    "eps_max":      ["MaxStrain", "MaximumStrain", "MaxAxialStrain", "AxialStrain"],
+    "passos":       ["NumberOfSteps", "NumSteps", "Steps", "StepCount"],
+    "duracao":      ["Duration", "TimeDuration", "Time"]
+  },
+
+  "resultados": {
+    "raiz":  ["Triaxial.Results", "Results.Triaxial", "Results"],
+    "ea":    ["Eps1", "Epsilon1", "AxialStrain", "EpsYY", "Eps_yy", "Strain1", "EpsilonYY"],
+    "q":     ["DeviatoricStress", "q", "Q", "Deviatoric"],
+    "du":    ["PExcess", "Pexcess", "ExcessPorePressure", "PExcessPore", "pExcess", "ExcessPP", "PWPExcess"],
+    "p":     ["MeanEffectiveStress", "pEff", "MeanEffStress", "PEff", "p"],
+    "s1":    ["SigEff1", "SigmaEff1", "Sig1", "Sigma1Eff", "EffSigma1"],
+    "s3":    ["SigEff3", "SigmaEff3", "Sig3", "Sigma3Eff", "EffSigma3"],
+    "_fuzzy": "Se nenhum nome acima existir, o script procura por semelhança nos atributos de Results (eps+1/yy, dev, excess)."
+  },
+
+  "abrir_soiltest": ["g_i.soiltest(mat)", "mat.soiltest()", "g_i.opensoiltest(mat)", "g_i.SoilTest(mat)",
+                     "g_i.soiltest(mat.Name)", "g_i.soiltest()"]
+}

@@ -1,0 +1,4 @@
+RESULTADOS INVALIDOS (versao 1 da automacao, 04/12/2026).
+Os ensaios rodaram DRENADOS e so ate 10 %: a atribuicao direta de propriedades no SoilTest
+criou atributos Python locais e nao chegou ao PLAXIS. Pode apagar esta pasta.
+Os resultados validos ficam em ..\plaxis_soiltest\ (versao 2).

@@ -1,0 +1,59 @@
+15:39:57 Conectando ao PLAXIS Input na porta 10000...
+15:39:57 Input conectado.
+15:39:57 abrir SoilTest: nada funcionou -> g_i.soiltest(mat): PlxScriptingError: Unsuccessful command:
+Error: Both PhiInter and CInter are zero. Enter proper PhiInter or CInter.
+Error: Use lambda greater than kappa.
+Error: M must be betwee | mat.soiltest(): AttributeError: Requested attribute 'soiltest' is not present | g_i.opensoiltest(mat): AttributeError: Requested attribute 'opensoiltest' is not present | g_i.SoilTest(mat): AttributeError: Requested attribute 'SoilTest' is not present | g_i.soiltest(mat.Name): PlxScriptingError: Unsuccessful command:
+Invalid parameters. Make sure that the specifi
+15:39:57 ======================================================================
+15:39:57 ABRA O SOILTEST MANUALMENTE: no PLAXIS Input, Materiais -> 'CU_MCC' -> botão SoilTest.
+15:39:57 No SoilTest: Expert -> Configure remote scripting server -> porta 10001, mesma senha -> Start.
+15:39:57 Depois volte aqui e aperte Enter.
+15:39:57 ======================================================================
+15:41:42 SoilTest conectado (modelo MCC).
+15:41:43 [aviso] não confirmou o modelo no SoilTest: SoilTest: modelo MCC: nada funcionou -> SoilModel='Modified Cam-Clay': PlxScriptingError: Unsuccessful command:
+Cannot set read-only property SoilModel | setproperties(SoilModel,'Modified Cam-Clay'): 
+15:41:44 DIAGNÓSTICO OK -> C:\Users\User\artigos-dados\dados-sim-trajetorias-tensoes\plaxis_resultados\diagnostico_soiltest.txt
+15:41:44 [1/56] A_MCC_iso_OCR1_B0.999
+15:41:44 Conectando ao PLAXIS Input na porta 10000...
+15:41:44 Input conectado.
+15:41:45 abrir SoilTest: nada funcionou -> g_i.soiltest(mat): PlxScriptingError: Unsuccessful command:
+Error: Both PhiInter and CInter are zero. Enter proper PhiInter or CInter.
+Error: Use lambda greater than kappa.
+Error: M must be betwee | mat.soiltest(): AttributeError: Requested attribute 'soiltest' is not present | g_i.opensoiltest(mat): AttributeError: Requested attribute 'opensoiltest' is not present | g_i.SoilTest(mat): AttributeError: Requested attribute 'SoilTest' is not present | g_i.soiltest(mat.Name): PlxScriptingError: Unsuccessful command:
+Invalid parameters. Make sure that the specifi
+15:41:45 ======================================================================
+15:41:45 ABRA O SOILTEST MANUALMENTE: no PLAXIS Input, Materiais -> 'CU_MCC' -> botão SoilTest.
+15:41:45 No SoilTest: Expert -> Configure remote scripting server -> porta 10001, mesma senha -> Start.
+15:41:45 Depois volte aqui e aperte Enter.
+15:41:45 ======================================================================
+15:41:54 SoilTest conectado (modelo MCC).
+15:41:54 [aviso] não confirmou o modelo no SoilTest: SoilTest: modelo MCC: nada funcionou -> SoilModel='Modified Cam-Clay': PlxScriptingError: Unsuccessful command:
+Cannot set read-only property SoilModel | setproperties(SoilModel,'Modified Cam-Clay'): 
+15:41:55   ok: 101 pontos em 10.9 s
+15:41:55 [2/56] A_MCC_iso_OCR2_B0.999
+15:41:56   ok: 101 pontos em 1.0 s
+15:41:56 [3/56] A_MCC_iso_OCR4_B0.999
+15:41:57   ok: 101 pontos em 1.1 s
+15:41:57 [4/56] A_MCC_iso_OCR8_B0.999
+15:41:58   ok: 101 pontos em 1.1 s
+15:41:58 [5/56] B_MCC_k0_OCR1_B0.999
+15:41:59   ok: 101 pontos em 1.1 s
+15:41:59 [6/56] B_MCC_k0_OCR2_B0.999
+15:42:01   ok: 101 pontos em 1.2 s
+15:42:01 [7/56] B_MCC_k0_OCR4_B0.999
+15:42:02   ok: 101 pontos em 1.1 s
+15:42:02 [8/56] B_MCC_k0_OCR8_B0.999
+15:42:03   ok: 101 pontos em 1.1 s
+15:42:03 [9/56] C_MC_iso_OCR1_B0.999
+15:42:03 Não deu para trocar o modelo no SoilTest aberto (SoilTest: trocar modelo para MC: nada funcionou -> SoilModel='Mohr-Coulomb': PlxScriptingError: Unsuccessful command:
+Cannot set read-only property SoilModel | setproperties(SoilModel,'Mohr-Coulomb'):); abrindo outro.
+15:42:04 abrir SoilTest: nada funcionou -> g_i.soiltest(mat): PlxScriptingError: Unsuccessful command:
+Error: cRef, phi and cInc are zero. Enter proper cRef, phi or cInc.
+Error: ERef is zero. ERef must be larger than zero. | mat.soiltest(): AttributeError: Requested attribute 'soiltest' is not present | g_i.opensoiltest(mat): AttributeError: Requested attribute 'opensoiltest' is not present | g_i.SoilTest(mat): AttributeError: Requested attribute 'SoilTest' is not present | g_i.soiltest(mat.Name): PlxScriptingError: Unsuccessful command:
+Invalid parameters. Make sure that the specified parameters matc
+15:42:04 ======================================================================
+15:42:04 ABRA O SOILTEST MANUALMENTE: no PLAXIS Input, Materiais -> 'CU_MC' -> botão SoilTest.
+15:42:04 No SoilTest: Expert -> Configure remote scripting server -> porta 10001, mesma senha -> Start.
+15:42:04 Depois volte aqui e aperte Enter.
+15:42:04 ======================================================================

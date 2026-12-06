@@ -1,0 +1,39 @@
+{
+  "_leia": "Lote CU no PLAXIS SoilTest. Nomes de parâmetros = os do plaxis_soiltest_auto.py (plaxis3d-automacao/soiltest, validado no PLAXIS real).",
+
+  "porta_input": 10000,
+  "espera_soiltest_s": 90,
+  "drenagem_material": "UA",
+  "eps_max_pct": 20.0,
+  "passos": 200,
+  "saida": "plaxis_soiltest",
+
+  "precons_iso": "k0nc_mcc",
+  "_precons_iso": "MCC isotrópico: o SoilTest lê PreconsolidationPressure como sigma'p VERTICAL e chega a p'c pelo K0nc do próprio MCC (0,754 com M = 0,984), então p'c = 0,911 sigma'p. 'k0nc_mcc' entra com sigma'p = p'c/0,911 (OCR isotrópico exato); 'direto' entra com sigma'p = p'c (rodada de 05/12/2026, OCR efetivo = 0,91 × nominal).",
+
+  "modelos": {
+    "MCC": {"modelo": "MCC", "ident": "CU_MCC",
+            "valores": {"lambda": 0.20, "kappa": 0.04, "M": 0.984, "nuur": 0.30, "eInit": 1.6, "PhiInter": 25},
+            "v_pc": 2.6,
+            "_obs": "Igual ao cu_ocr_mcc.py. eInit é ajustado no SoilTest em cada caso: v_pc - 1 + kappa*ln(OCR). PhiInter > 0 é exigido pelo SoilTest."},
+    "MC":  {"modelo": "MC", "ident": "CU_MC",
+            "valores": {"ERef": 10000, "nu": 0.25, "cRef": 0.1, "phi": 25.0, "psi": 0.0}},
+    "HS":  {"modelo": "HS", "ident": "CU_HS",
+            "valores": {"E50ref": 2000, "Eoedref": 1000, "Eurref": 9000, "m": 1.0, "nuur": 0.20, "pref": 100,
+                        "cref": 0.1, "phi": 25.0, "psi": 0.0, "K0nc": 0.577, "Rf": 0.9},
+            "_obs": "Parâmetros do estudo CU × modelos constitutivos."},
+    "HSsmall": {"modelo": "HSsmall", "ident": "CU_HSsmall",
+            "valores": {"E50ref": 2000, "Eoedref": 1000, "Eurref": 9000, "m": 1.0, "nuur": 0.20, "pref": 100,
+                        "cref": 0.1, "phi": 25.0, "psi": 0.0, "G0ref": 12000, "gamma07": 0.0002, "K0nc": 0.577, "Rf": 0.9}}
+  },
+
+  "blocos": {
+    "A": {"descricao": "MCC CIU, OCR 1-2-4-8, p'c = 400 kPa (confere o cu_ocr_mcc.py)",
+          "modelos": ["MCC"], "ocr": [1, 2, 4, 8], "adensamento": ["iso"], "pc_iso": 400.0},
+    "B": {"descricao": "MCC CK0U, OCR 1-2-4-8, sigma'p vertical = 400 kPa, K0 de Mayne & Kulhawy",
+          "modelos": ["MCC"], "ocr": [1, 2, 4, 8], "adensamento": ["k0"], "sigp_vertical": 400.0},
+    "C": {"descricao": "MC, HS e HSsmall em CIU e CK0U, OCR 1-2-4-8 (estudo CU × modelos constitutivos)",
+          "modelos": ["MC", "HS", "HSsmall"], "ocr": [1, 2, 4, 8], "adensamento": ["iso", "k0"],
+          "pc_iso": 400.0, "sigp_vertical": 400.0}
+  }
+}

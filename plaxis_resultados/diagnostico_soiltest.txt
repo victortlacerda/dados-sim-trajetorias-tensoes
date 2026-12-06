@@ -1,0 +1,166 @@
+Diagnóstico SoilTest — 2026-12-04 15:39:57
+
+Python: 3.12.3 (tags/v3.12.3:f6650f9ad, Apr 15 2024, 14:03:39) [MSC v.1929 64 bit (AMD64)]
+
+----- Material -----
+dir(): Colour, Comments, Identification, M, Metadata, Name, SoilModel, TypeName, UserFeatures, attr_cache, commands, dump, eInit, echo, get_cmd_line_repr, get_equivalent, getmetadata, info, kappa, lambda, materialcommand, multiply, nuUR, observers, rename, reset_cache, save, setcolour, setmetadata, setproperties
+info():
+Material
+  Commands: echo, commands, rename, multiply, info, setproperties, getmetadata, setmetadata, materialcommand, setcolour, save
+  Attributes: Name, TypeName, Comments, UserFeatures, Metadata, Colour, Identification
+g.echo():
+SoilMat named "Material"
+  General:
+    MaterialSet:
+      Identification: "CU_MCC"
+      SoilModel: Modified Cam-Clay (8)
+    VoidRatio:
+      eInit: 0.5 
+  Mechanical:
+    Stiffness:
+      lambda: 2E-9 
+      kappa: 1E-9 
+      nuUR: 0.15 
+    Strength:
+      M: 3 
+g.info():
+Material
+  Commands: echo, commands, rename, multiply, info, setproperties, getmetadata, setmetadata, materialcommand, setcolour, save
+  Attributes: Name, TypeName, Comments, UserFeatures, Metadata, Colour, Identification
+
+----- Triaxial -----
+dir(): ApplyMobilisedShearStrength, ArcLength, Behaviour, Caption, CellPressure, Comments, Consolidation, CyclicPhases, Direction, Duration, Error, Iteration, K0, MaximumStrain, Metadata, MobilisedShearStrength, Name, Phases, PreconsolidationPressure, Relax, Results, SeInit, Selected, SigxxTotInit, Sigxxinit, SigxyTotInit, Sigxyinit, SigyyTotInit, Sigyyinit, SigyzTotInit, Sigyzinit, SigzxTotInit, Sigzxinit, SigzzTotInit, Sigzzinit, Steps, SuctionCondition, SuctionInit, TempInit, TestControlType, ThermalCondition, TotalCellPressure, TypeName, UserFeatures, Visible, addphase, attr_cache, commands, deletecyclicphases, deletephase, dump, echo, get_cmd_line_repr, get_equivalent, getmetadata, info, insertphase, markphasescyclic, multiply, observers, rename, set, setmetadata, setproperties
+info():
+Triaxial
+  Commands: echo, commands, rename, set, multiply, info, setproperties, getmetadata, setmetadata, addphase, insertphase, deletephase, markphasescyclic, deletecyclicphases
+  Attributes: Name, TypeName, Comments, UserFeatures, Metadata, Caption, Error, Relax, Iteration, ArcLength, SigxxTotInit, SigyyTotInit, SigzzTotInit, SigxyTotInit, SigyzTotInit, SigzxTotInit, Sigxxinit, Sigyyinit, Sigzzinit, Sigxyinit, Sigyzinit, Sigzxinit, Behaviour, TestControlType, ApplyMobilisedShearStrength, MobilisedShearStrength, PreconsolidationPressure, SuctionCondition, ThermalCondition, TempInit, SuctionInit, Selected, Visible, Phases, CyclicPhases, Results, SeInit, Consolidation, K0, CellPressure, TotalCellPressure, Duration, Direction, MaximumStrain, Steps
+g.echo():
+Triaxial named "Triaxial"
+  Caption: "Triaxial"
+  Error: 0.01
+  Relax: 1
+  Iteration: 50
+  ArcLength: False
+  Sigxxinit: -100
+  Sigyyinit: -100
+  Sigzzinit: -100
+  Sigxyinit: 0
+  Sigyzinit: 0
+  Sigzxinit: 0
+  Behaviour: Drained (0)
+  PreconsolidationPressure: 0
+  Phases: VLPhaseList named "VLPhaseList_1"
+    Count: 1
+    0/-1. VLPhase named "VLPhase_1"
+  Results: Results named "Results_1"
+  Consolidation: Isotropic (0)
+  K0: 1
+  CellPressure: 100
+  Direction: Compression (0)
+  MaximumStrain: 10
+  Steps: 100
+g.info():
+Triaxial
+  Commands: echo, commands, rename, set, multiply, info, setproperties, getmetadata, setmetadata, addphase, insertphase, deletephase, markphasescyclic, deletecyclicphases
+  Attributes: Name, TypeName, Comments, UserFeatures, Metadata, Caption, Error, Relax, Iteration, ArcLength, SigxxTotInit, SigyyTotInit, SigzzTotInit, SigxyTotInit, SigyzTotInit, SigzxTotInit, Sigxxinit, Sigyyinit, Sigzzinit, Sigxyinit, Sigyzinit, Sigzxinit, Behaviour, TestControlType, ApplyMobilisedShearStrength, MobilisedShearStrength, PreconsolidationPressure, SuctionCondition, ThermalCondition, TempInit, SuctionInit, Selected, Visible, Phases, CyclicPhases, Results, SeInit, Consolidation, K0, CellPressure, TotalCellPressure, Duration, Direction, MaximumStrain, Steps
+
+----- Triaxial.Results -----
+dir(): Comments, DeviatoricStrain, DeviatoricStress, DeviatoricStressT, Eps1, Eps2, Eps3, Epsxx, Epsyy, Epszz, Gamxy, Gamyz, Gamzx, MeanEffStress, MeanTotStress, Metadata, MobilizedShearStrength, Name, PActive, PExcess, PTotal, Saturation, SaturationEffective, SigEMin2, SigESum2, SigmaEMin2, SigmaESum2, SigmaEffective, SigmaEffective1, SigmaEffective2, SigmaEffective3, SigxxE, SigxxT, Sigxy, SigyyE, SigyyT, Sigyz, Sigzx, SigzzE, SigzzT, Suction, Temperature, Time, TotalVolumetricStrain, TypeName, UnfrozenWaterSaturationAsRatio, UserFeatures, attr_cache, commands, dump, echo, get_cmd_line_repr, get_equivalent, getmetadata, info, multiply, observers, rename, secant, set, set_stagedIP_value, setmetadata, setproperties, tangent, value
+info():
+Results_1
+  Commands: echo, commands, rename, multiply, info, setproperties, getmetadata, setmetadata, tangent, secant
+  Attributes: Name, TypeName, Comments, UserFeatures, Metadata, Time, Epsxx, Epsyy, Epszz, Gamxy, Gamyz, Gamzx, SigxxE, SigyyE, SigzzE, MobilizedShearStrength, Sigxy, Sigyz, Sigzx, PTotal, PExcess, PActive, Suction, Saturation, SaturationEffective, UnfrozenWaterSaturationAsRatio, Temperature, Eps1, Eps2, Eps3, TotalVolumetricStrain, SigmaEffective, SigmaEffective1, SigmaEffective2, SigmaEffective3, MeanEffStress, DeviatoricStress, DeviatoricStressT, SigmaESum2, SigmaEMin2, SigEMin2, DeviatoricStrain, SigxxT, SigyyT, SigzzT, MeanTotStress, SigESum2
+g.echo():
+Triaxial.Results: Results named "Results_1"
+  Time: PlxValuesWithUnit named "Time"
+  Epsxx: PlxValuesWithUnit named "Epsxx"
+  Epsyy: PlxValuesWithUnit named "Epsyy"
+  Epszz: PlxValuesWithUnit named "Epszz"
+  Gamxy: PlxValuesWithUnit named "Gamxy"
+  Gamyz: PlxValuesWithUnit named "Gamyz"
+  Gamzx: PlxValuesWithUnit named "Gamzx"
+  SigxxE: PlxValuesWithUnit named "SigxxE"
+  SigyyE: PlxValuesWithUnit named "SigyyE"
+  SigzzE: PlxValuesWithUnit named "SigzzE"
+  MobilizedShearStrength: PlxValuesWithUnit named "MobilizedShearStrength"
+  Sigxy: PlxValuesWithUnit named "Sigxy"
+  Sigyz: PlxValuesWithUnit named "Sigyz"
+  Sigzx: PlxValuesWithUnit named "Sigzx"
+  PExcess: PlxValuesWithUnit named "PExcess"
+  Eps1: PlxValuesWithUnit named "Eps1"
+  Eps2: PlxValuesWithUnit named "Eps2"
+  Eps3: PlxValuesWithUnit named "Eps3"
+  TotalVolumetricStrain: PlxValuesWithUnit named "TotalVolumetricStrain"
+  SigmaEffective: PlxValuesWithUnit named "SigmaEffective"
+  SigmaEffective1: PlxValuesWithUnit named "SigmaEffective1"
+  SigmaEffective2: PlxValuesWithUnit named "SigmaEffective2"
+  SigmaEffective3: PlxValuesWithUnit named "SigmaEffective3"
+  MeanEffStress: PlxValuesWithUnit named "MeanEffStress"
+  DeviatoricStress: PlxValuesWithUnit named "DeviatoricStress"
+  DeviatoricStressT: PlxValuesWithUnit named "DeviatoricStressT"
+  SigmaESum2: PlxValuesWithUnit named "SigmaESum2"
+  SigmaEMin2: PlxValuesWithUnit named "SigmaEMin2"
+  SigEMin2: PlxValuesWithUnit named "SigEMin2"
+  DeviatoricStrain: PlxValuesWithUnit named "DeviatoricStrain"
+  SigxxT: PlxValuesWithUnit named "SigxxT"
+  SigyyT: PlxValuesWithUnit named "SigyyT"
+  SigzzT: PlxValuesWithUnit named "SigzzT"
+  MeanTotStress: PlxValuesWithUnit named "MeanTotStress"
+  SigESum2: PlxValuesWithUnit named "SigESum2"
+g.info():
+Triaxial.Results
+  Commands: echo, commands, set, multiply, info
+
+----- g_t -----
+dir(): apply, attr_cache, ca, calculate, close, cms, commands, dump, echo, get_cmd_line_repr, get_equivalent, getmetadata, gmd, info, kill, map, mul, multiply, obs, observers, r, redo, rename, rn, save, selection, set, setmetadata, setproperties, smd, sps, sv, u, ua, unassign, undo, val, validate
+info():
+Project
+  Commands: echo, commands, rename, set, multiply, info, setproperties, getmetadata, setmetadata, undo, redo, close
+  Attributes: Name, TypeName, Comments, UserFeatures, Metadata, Version, UnitLength, UnitForce, UnitTime
+g.echo():
+VLProject named "Project"
+  Version: 8
+  UnitLength: m (2)
+  UnitForce: kN (1)
+  UnitTime: day (3)
+g.info():
+Project
+  Commands: echo, commands, rename, set, multiply, info, setproperties, getmetadata, setmetadata, undo, redo, close
+  Attributes: Name, TypeName, Comments, UserFeatures, Metadata, Version, UnitLength, UnitForce, UnitTime
+
+
+Caso de teste DIAG_A_MCC_iso_OCR1_B0.999: 101 pontos; última linha: {'ea': '-0.1', 'q': '415.51906', 'du': '0.0', 'p': '-538.509663333333', 's1': '-815.52237', 's3': '-400.003308314828'}
+
+Avisos: nenhum
+
+
+Grafias que funcionaram:
+{
+ "material: nome": "Identification='CU_MCC'",
+ "material: modelo MCC": "SoilModel='Modified Cam-Clay'",
+ "material: lambda": "lambda=0.2",
+ "material: kappa": "kappa=0.04",
+ "material: M": "M=0.984",
+ "material: nu": "nu=0.3",
+ "material: einit": "eInit=1.6",
+ "material: gammaUnsat": "gammaUnsat=18.0",
+ "material: gammaSat": "gammaSat=18.0",
+ "material: Undrained (A)": "DrainageType='Undrained (A)'",
+ "material: comportamento não drenado manual": "UndrainedBehaviour='Manual'",
+ "material: B de Skempton": "SkemptonB=0.999",
+ "objeto Triaxial": "Triaxial",
+ "ensaio: não drenado": "Drainage='Undrained'",
+ "ensaio: adensamento isotrópico": "ConsolidationType='Isotropic'",
+ "ensaio: sigma'3 inicial": "CellPressure=400.0",
+ "ensaio: sigma'p vertical": "VerticalPreconsolidationStress=410.20470104205305",
+ "ensaio: deformação máxima": "MaxStrain=20.0",
+ "ensaio: número de passos": "NumberOfSteps=200",
+ "calcular": "g_t.calculate(Triaxial)",
+ "raiz de resultados": "Triaxial.Results",
+ "resultado: ea": "Eps1",
+ "resultado: q": "DeviatoricStress",
+ "resultado: du": "PExcess",
+ "resultado: p": "MeanEffStress",
+ "resultado: s1": "SigmaEffective1",
+ "resultado: s3": "SigmaEffective3"
+}
