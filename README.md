@@ -44,7 +44,7 @@ marcando o cruzamento com a envoltória e com a linha de estado crítico (CSL). 
 | `dados/` | resultados do Python |
 | `figuras/` | figuras do artigo (os scripts já gravam aqui) |
 | `RESULTADOS_PLAXIS.md, LEIA-ME_PLAXIS.md` | resultados e instruções da campanha |
-| `referencias/, docs/` | referências ABNT e regras COBRAMSEG |
+| `referencias/, docs/` | referências ABNT |
 
 ## Relação com outros repositórios
 
@@ -53,11 +53,9 @@ marcando o cruzamento com a envoltória e com a linha de estado crítico (CSL). 
 
 ---
 
-# Rascunho do artigo — formato COBRAMSEG 2026
+# Rascunho do artigo
 
-> Regras em [`docs/COBRAMSEG2026.md`](docs/COBRAMSEG2026.md): **4 a 8 páginas**, template oficial, sem divulgação comercial, resumo + abstract, referências ABNT. Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
-
-**Tema do congresso sugerido:** Propriedades e comportamento de solos / ensino de geotecnia
+> Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
 
 **Título:** Trajetórias de tensões de argilas normalmente adensadas e pré-adensadas em ensaios CU: Cam-Clay Modificado, Hardening Soil e HS small no PLAXIS SoilTest
 
@@ -67,7 +65,7 @@ marcando o cruzamento com a envoltória e com a linha de estado crítico (CSL). 
 
 ## RESUMO
 
-[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; conferir o limite de palavras no template (sugestão: até 200 palavras)]
+[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; sugestão: até 200 palavras]
 
 [Rascunho] Ensaios triaxiais CU com OCR de 1 a 8 foram simulados no PLAXIS SoilTest e em Python para mostrar como a
 história de tensões muda a trajetória de tensões efetivas e a resistência não drenada. No Cam-Clay Modificado, a
@@ -138,7 +136,7 @@ volta à CSL; HS = MC na PA; HS small contrátil]
 
 [REFERÊNCIAS — ABNT NBR 6023, ordem alfabética; só o que for citado no texto. Lista de trabalho em [`referencias/REFERENCIAS.md`](referencias/REFERENCIAS.md)]
 
-## Orçamento de páginas (meta: 8 páginas no template)
+## Orçamento de páginas (estimativa)
 
 | parte | páginas | figuras/tabelas |
 |---|---|---|
